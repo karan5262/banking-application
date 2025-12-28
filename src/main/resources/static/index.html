@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Bank</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏦 Secure Bank</h1>
+    <p>Your Trusted Digital Banking Partner</p>
+</header>
+
+<div class="container">
+
+    <!-- 1. Create Account -->
+    <section>
+        <h2>Create Savings Account</h2>
+        <input id="name" placeholder="Full Name">
+        <input id="email" placeholder="Email">
+        <input id="phone" placeholder="Phone">
+        <input id="balance" placeholder="Initial Balance">
+        <button onclick="createAccount()">Create Account</button>
+    </section>
+
+    <!-- 2. Transfer Money -->
+    <section>
+        <h2>Transfer Money</h2>
+        <input id="fromId" placeholder="From Account ID">
+        <input id="toId" placeholder="To Account ID">
+        <input id="amount" placeholder="Amount">
+        <button onclick="transferMoney()">Transfer</button>
+    </section>
+
+    <!-- 3. Transaction History -->
+    <section>
+        <h2>Transaction History</h2>
+        <input id="historyId" placeholder="Account ID">
+        <button onclick="getHistory()">View History</button>
+        <pre id="historyResult"></pre>
+    </section>
+
+    <!-- 4. Card Management -->
+    <section>
+        <h2>Card – International Usage</h2>
+        <input id="cardAccountId" placeholder="Account ID">
+        <button onclick="createCard()">Create Card</button>
+        <button onclick="enableInternational()">Enable International</button>
+        <button onclick="disableInternational()">Disable International</button>
+        <pre id="cardResult"></pre>
+    </section>
+
+    <!-- 5. Recurring Deposit -->
+    <section>
+        <h2>Recurring Deposit (RD)</h2>
+        <input id="rdAccountId" placeholder="Account ID">
+        <input id="monthlyAmount" placeholder="Monthly Amount">
+        <input id="duration" placeholder="Duration (Months)">
+        <button onclick="createRD()">Create RD</button>
+        <pre id="rdResult"></pre>
+    </section>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
